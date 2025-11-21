@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Uppgift 3</title>
+  </head>
+  <body>
+    <script>
+      // Detta är del 2a av uppgiften (odd loop)
+      for (let count = 0; count < 10; count += 1) {
+        let symbol;
+        if (count === 4) {
+          symbol = "Q";
+        } else {
+          symbol = count % 2 === 0 ? "O" : "X";
+        }
+        document.body.innerHTML += symbol;
+      }
+
+      document.body.innerHTML += "<br><br>";
+
+      // Detta är del 2b av uppgiften (odder loops)
+      for (let count = 0; count < 20; count += 1) {
+        let randomSpaces = Math.floor(Math.random() * 5) + 1;
+        let spaces = "&nbsp;".repeat(randomSpaces);
+        document.body.innerHTML += "O" + spaces;
+      }
+
+      // Detta är del 2c av uppgiften (loopdi-loop)
+      let citynames = ["Kiruna", "Uppsala", "Malmo", "Gothenburg", "Stockholm"];
+      citynames.forEach((city) => {
+        for (const letter of city) {
+          console.log(letter);
+        }
+      });
+    </script>
+  </body>
+</html>
